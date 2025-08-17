@@ -1,1 +1,5 @@
 #Aqui dentro agregamos las rutas de los archivos o carpetas que no queremos que git tome en cuenta
+#Ejemplo:
+**/.DS_Store
+#Cualquier archivo con extension .DS_Store será ignorado
+
